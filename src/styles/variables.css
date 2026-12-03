@@ -1,0 +1,19 @@
+:root {
+  --color-primary: #c62828;
+  --color-primary-hover: #a11111;
+  --color-primary-soft: #f0dedc;
+  --color-on-primary: #ffffff;
+  --color-focus: #376ead;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+
+  --radius-md: 8px;
+
+  --color-text: #333333;
+  --color-heading: #111111;
+  --color-bg: #ffffff;
+}
