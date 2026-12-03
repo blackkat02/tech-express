@@ -4,7 +4,7 @@
   justify-content: center;
   gap: var(--space-2);
   border: 2px solid transparent;
-  border-radius: var(--radius-md);
+  border-radius: var(--c-btn-radius);
   font: inherit;
   font-weight: 600;
   cursor: pointer;
@@ -13,7 +13,7 @@
 
 /* Фокус видно лише при навігації з клавіатури */
 .button:focus-visible {
-  outline: 3px solid var(--color-focus);
+  outline: 3px solid var(--c-btn-focus-ring);
   outline-offset: 2px;
 }
 
@@ -24,26 +24,28 @@
 
 /* Варіанти */
 .primary {
-  background: var(--color-primary);
-  color: var(--color-on-primary);
+  background: var(--c-btn-primary-bg);
+  color: var(--c-btn-primary-fg);
 }
 .primary:hover:not(:disabled) {
-  background: var(--color-primary-hover);
+  background: var(--c-btn-primary-bg-hover);
 }
 
 .secondary {
   background: transparent;
-  color: var(--color-primary);
-  border-color: var(--color-primary);
+  color: var(--c-btn-secondary-fg);
+  border-color: var(--c-btn-secondary-border);
 }
-.secondary:hover:not(:disabled),
-.ghost:hover:not(:disabled) {
-  background: var(--color-primary-soft);
+.secondary:hover:not(:disabled) {
+  background: var(--c-btn-secondary-bg-hover);
 }
 
 .ghost {
   background: transparent;
-  color: var(--color-primary);
+  color: var(--c-btn-ghost-fg);
+}
+.ghost:hover:not(:disabled) {
+  background: var(--c-btn-ghost-bg-hover);
 }
 
 /* Розміри */

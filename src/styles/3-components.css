@@ -1,0 +1,38 @@
+/**
+ * LAYER 3 — COMPONENT TOKENS
+ * One group per component. Every value points at a layer 2
+ * semantic token — no primitives, no literals.
+ *
+ * Components read ONLY these --c-* names:
+ *   Button.module.css → background: var(--c-btn-primary-bg);
+ *
+ * Chain: --c-btn-primary-bg → --color-primary → --prim-red-600 → #c62828
+ * To restyle every primary button, change one line here;
+ * to re-theme the whole app, change layer 2.
+ */
+:root {
+  /* ── Button ──────────────────────────────────────────── */
+  --c-btn-radius: var(--radius-md);
+  --c-btn-focus-ring: var(--color-focus);
+
+  /* primary */
+  --c-btn-primary-bg: var(--color-primary);
+  --c-btn-primary-bg-hover: var(--color-primary-hover);
+  --c-btn-primary-fg: var(--color-on-primary);
+
+  /* secondary: outlined */
+  --c-btn-secondary-fg: var(--color-primary);
+  --c-btn-secondary-border: var(--color-primary);
+  --c-btn-secondary-bg-hover: var(--color-primary-soft);
+
+  /* ghost: text only */
+  --c-btn-ghost-fg: var(--color-primary);
+  --c-btn-ghost-bg-hover: var(--color-primary-soft);
+
+  /* ── Countdown ───────────────────────────────────────── */
+  /* for build ChristmasCountdown, e.g.
+     --c-countdown-digit-fg: var(--color-heading); */
+
+  /* ── GiftCard / Search / Toast / Snowfall ────────────── */
+  /* one group per component, same pattern */
+}
