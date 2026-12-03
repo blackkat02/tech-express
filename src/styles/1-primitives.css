@@ -1,0 +1,30 @@
+/**
+ * LAYER 1 — PRIMITIVES
+ * Raw values. The only file where literal colours appear.
+ * Names describe the value, not its usage (red-600, not "button").
+ * Components never read --prim-* directly: go through layer 2.
+ *
+ * Exception: spacing and radius scales are used by components directly.
+ */
+:root {
+  /* ---- colour palette ---- */
+  --prim-red-50: #f0dedc;
+  --prim-red-600: #c62828;
+  --prim-red-800: #a11111;
+
+  --prim-blue-600: #376ead;
+
+  --prim-gray-800: #333333;
+  --prim-gray-900: #111111;
+  --prim-white: #ffffff;
+
+  /* ---- spacing scale ---- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+
+  /* ---- radius ---- */
+  --radius-md: 8px;
+}

@@ -1,0 +1,21 @@
+/**
+ * LAYER 2 — SEMANTIC
+ * Role-based aliases: what a value means in the UI.
+ * Every value points at a layer 1 primitive — no literals.
+ * Re-map this layer to re-theme the whole app.
+ */
+:root {
+  /* ---- brand / actions ---- */
+  --color-primary: var(--prim-red-600);
+  --color-primary-hover: var(--prim-red-800);
+  --color-primary-soft: var(--prim-red-50);
+  --color-on-primary: var(--prim-white);
+
+  /* ---- focus ---- */
+  --color-focus: var(--prim-blue-600);
+
+  /* ---- text / surfaces ---- */
+  --color-text: var(--prim-gray-800);
+  --color-heading: var(--prim-gray-900);
+  --color-bg: var(--prim-white);
+}
